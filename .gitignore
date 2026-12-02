@@ -37,7 +37,6 @@ Thumbs.db
 *.class
 
 # Maven/Gradle
-.mvn/
 .settings/
 .gradle/
 log/
