@@ -49,17 +49,6 @@ This is a team project built with [Fatma Nur Karagöz](https://github.com/fatman
 
 ---
 
-<!-- Screenshots: add images to docs/screenshots/ and remove this comment wrapper
-## 📸 Screenshots
-
-| Customer Menu | Cart | Waiter Panel | Admin Dashboard |
-|
--->
-
----|---|---|---|
-| ![Menu](docs/screenshots/menu.png) | ![Cart](docs/screenshots/cart.png) | ![Waiter](docs/screenshots/waiter.png) | ![Admin](docs/screenshots/admin.png) |
-
----
 
 ## 🏗️ Architecture
 
